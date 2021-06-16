@@ -1,5 +1,7 @@
 Welcome to the Repo-06 wiki!
 
+## **Team details:-**
+
 |Sl.no | Student Name         |        Student USN           |  GitHub ID    |
 |------|----------------------|------------------------------|-------------  |
 |1     |   Priya Jadekar      |  01fe20bcs078                | Priya-Jadekar | 
